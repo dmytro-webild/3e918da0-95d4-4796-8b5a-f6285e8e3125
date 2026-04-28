@@ -51,6 +51,7 @@ export default function LandingPage() {
         variant: "gradient-bars"}}
       title="Unleash Your Inner Gamer"
       description="Discover the latest trends, deep-dive lore, and expert trivia on the most popular titles across every platform."
+      buttons={[{ text: "Start Playing", href: "#features" }]}
       testimonials={[
         {
           name: "Alex R.",          handle: "@gamer01",          testimonial: "The best trivia site I've ever found!",          rating: 5,
